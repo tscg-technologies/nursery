@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore indoor plants, outdoor plants, flowering plants and gardening essentials at Nursery Plants.">
+    <title>Nursery Plants | Bring Nature Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement">
+        <p>Bring home greenery and make every space feel alive!</p>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-wrapper">
+            <a href="#" class="logo">Nursery<span>Plants.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="nav" id="navMenu">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#collections">Collections</a>
+                <a href="#services">Services</a>
+                <a href="#contact" class="nav-button">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="eyebrow">GROW GREEN. LIVE BETTER.</span>
+                    <h1>Bring Nature <br>Closer to <span>Your Home.</span></h1>
+                    <p>
+                        Discover beautiful indoor plants, outdoor greenery and
+                        gardening essentials to create your own peaceful green space.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#collections" class="btn btn-primary">Explore Plants</a>
+                        <a href="#about" class="btn btn-outline">Discover More</a>
+                    </div>
+                    <div class="hero-note">
+                        <span>✿</span> A little green makes a big difference.
+                    </div>
+                </div>
+
+                <div class="hero-image image-placeholder hero-placeholder">
+                    <img src="images/Monstera_plant_in_terracotta_pot.png" alt="Lush monstera in a terracotta pot">
+                    <span class="hero-circle"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits -->
+        <section class="benefits">
+            <div class="container benefits-grid">
+                <div class="benefit-item">
+                    <span>🌱</span>
+                    <div>
+                        <h3>Healthy Plants</h3>
+                        <p>Carefully maintained greenery</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <span>🪴</span>
+                    <div>
+                        <h3>Wide Collection</h3>
+                        <p>Plants for every space</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <span>🌿</span>
+                    <div>
+                        <h3>Expert Guidance</h3>
+                        <p>Helpful plant care advice</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <span>🚚</span>
+                    <div>
+                        <h3>Demo Delivery</h3>
+                        <p>Convenient delivery options</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="section about" id="about">
+            <div class="container about-grid">
+                <div class="about-image image-placeholder">
+                    <img src="images/Plant_nursery_garden_path.png" alt="A welcoming garden path through a plant nursery">
+                </div>
+                <div class="about-content">
+                    <span class="eyebrow">ABOUT OUR NURSERY</span>
+                    <h2>Growing Happiness, <span>One Plant at a Time.</span></h2>
+                    <p>
+                        Nursery Plants is a fictional nursery website created to showcase
+                        a welcoming destination for plant lovers. Explore a variety of
+                        greenery, discover gardening inspiration and learn how to care
+                        for your plants.
+                    </p>
+                    <p>
+                        Whether you are starting your first indoor garden or refreshing
+                        your outdoor space, find inspiration for every green corner.
+                    </p>
+                    <a href="#collections" class="text-link">Explore Our Collection →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Collections -->
+        <section class="section collections" id="collections">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">EXPLORE OUR GREEN WORLD</span>
+                    <h2>Discover Our <span>Plant Collections</span></h2>
+                    <p>Find the perfect plants to bring your spaces to life.</p>
+                </div>
+
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Plants</button>
+                    <button class="filter-btn" data-filter="indoor">Indoor</button>
+                    <button class="filter-btn" data-filter="outdoor">Outdoor</button>
+                    <button class="filter-btn" data-filter="flowering">Flowering</button>
+                </div>
+
+                <div class="plant-grid">
+                    <article class="plant-card" data-category="indoor">
+                        <div class="plant-image image-placeholder"><img src="images/Peace_lily_in_ceramic_pot.png" alt="Peace lily in a ceramic pot"></div>
+                        <div class="plant-info"><span>INDOOR PLANT</span>
+                            <h3>Peace Lily</h3>
+                            <p>Elegant greenery for indoor spaces.</p><strong>₹450</strong>
+                        </div>
+                    </article>
+
+                    <article class="plant-card" data-category="indoor">
+                        <div class="plant-image image-placeholder"><img src="images/Snake_plant_in_terracotta_pot.png" alt="Snake plant in a terracotta pot"></div>
+                        <div class="plant-info"><span>INDOOR PLANT</span>
+                            <h3>Snake Plant</h3>
+                            <p>A beautiful and easy-care plant.</p><strong>₹350</strong>
+                        </div>
+                    </article>
+
+                    <article class="plant-card" data-category="outdoor">
+                        <div class="plant-image image-placeholder"><img src="images/Areca_palm_in_terracotta_pot.png" alt="Areca palm in a terracotta pot"></div>
+                        <div class="plant-info"><span>OUTDOOR PLANT</span>
+                            <h3>Areca Palm</h3>
+                            <p>A tropical touch for your garden.</p><strong>₹650</strong>
+                        </div>
+                    </article>
+
+                    <article class="plant-card" data-category="flowering">
+                        <div class="plant-image image-placeholder"><img src="images/Rose_plant_in_terracotta_pot.png" alt="Rose plant in a terracotta pot"></div>
+                        <div class="plant-info"><span>FLOWERING PLANT</span>
+                            <h3>Rose Plant</h3>
+                            <p>Classic blooms with natural beauty.</p><strong>₹250</strong>
+                        </div>
+                    </article>
+
+                    <article class="plant-card" data-category="outdoor">
+                        <div class="plant-image image-placeholder"><img src="images/Money_plant_in_ceramic_pot.png" alt="Money plant in a ceramic pot"></div>
+                        <div class="plant-info"><span>OUTDOOR PLANT</span>
+                            <h3>Money Plant</h3>
+                            <p>Fresh greenery for balconies.</p><strong>₹180</strong>
+                        </div>
+                    </article>
+
+                    <article class="plant-card" data-category="flowering">
+                        <div class="plant-image image-placeholder"><img src="images/Hibiscus_plant_in_pot.png" alt="Hibiscus plant in a pot"></div>
+                        <div class="plant-info"><span>FLOWERING PLANT</span>
+                            <h3>Hibiscus</h3>
+                            <p>Bright flowers for sunny gardens.</p><strong>₹300</strong>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gardening Services -->
+        <section class="section services" id="services">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">MORE THAN JUST PLANTS</span>
+                    <h2>Our Gardening <span>Services</span></h2>
+                    <p>Simple solutions to help you create and maintain green spaces.</p>
+                </div>
+
+                <div class="service-grid">
+                    <div class="service-card">
+                        <div class="service-icon">🌿</div>
+                        <h3>Garden Design</h3>
+                        <p>Ideas and planning for beautiful home and outdoor gardens.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🪴</div>
+                        <h3>Plant Consultation</h3>
+                        <p>Guidance on selecting plants for different spaces and conditions.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">💧</div>
+                        <h3>Plant Maintenance</h3>
+                        <p>Helpful care routines for healthy and thriving plants.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Plant Care -->
+        <section class="section care">
+            <div class="container care-grid">
+                <div class="care-content">
+                    <span class="eyebrow">A LITTLE CARE GOES A LONG WAY</span>
+                    <h2>Keep Your Plants <span>Happy & Healthy.</span></h2>
+                    <p>Healthy plants begin with simple, consistent care. Follow these basic tips to help your greenery
+                        thrive.</p>
+                    <ul class="care-list">
+                        <li><span>✓</span> Give plants the right amount of sunlight.</li>
+                        <li><span>✓</span> Water according to each plant's needs.</li>
+                        <li><span>✓</span> Use suitable soil and growing pots.</li>
+                        <li><span>✓</span> Remove dry leaves and check plant health.</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Ask for Guidance</a>
+                </div>
+                <div class="care-image image-placeholder">
+                    <img src="images/Hands_watering_potted_houseplant.png" alt="Hands watering a potted houseplant">
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta">
+            <div class="container cta-content">
+                <span class="eyebrow">LET'S MAKE YOUR SPACE GREENER</span>
+                <h2>Ready to Create Your Own Green Corner?</h2>
+                <p>Explore our plant collections and find inspiration for your home and garden.</p>
+                <a href="#contact" class="btn btn-light">Get in Touch</a>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section contact" id="contact">
+            <div class="container contact-grid">
+                <div class="contact-content">
+                    <span class="eyebrow">CONTACT US</span>
+                    <h2>Let's Talk <span>Plants.</span></h2>
+                    <p>Have a question about plants or gardening? Send us a message using the demo contact form.</p>
+
+                    <div class="contact-detail"><span>📍</span>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Plot 00, Green Garden Avenue, Demo Layout, Hyderabad, Telangana – 500000</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail"><span>📞</span>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 90000 00000</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail"><span>✉️</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hello@nurseryplants.demo</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <h3>Send Us a Message</h3>
+                    <div class="form-row">
+                        <div class="form-group"><label for="name">Your Name</label><input type="text" id="name"
+                                placeholder="Enter your name" required></div>
+                        <div class="form-group"><label for="email">Email Address</label><input type="email" id="email"
+                                placeholder="Enter your email" required></div>
+                    </div>
+                    <div class="form-group"><label for="subject">Subject</label><input type="text" id="subject"
+                            placeholder="How can we help?"></div>
+                    <div class="form-group"><label for="message">Your Message</label><textarea id="message" rows="5"
+                            placeholder="Write your message..." required></textarea></div>
+                    <button type="submit" class="btn btn-primary">Submit Message</button>
+                    <p class="form-message" id="formMessage" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="#" class="logo footer-logo">Nursery<span>Plants.</span></a>
+                <p>Bringing nature closer to your home with beautiful greenery and gardening inspiration.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#collections">Collections</a>
+                <a href="#services">Services</a>
+            </div>
+            <div class="footer-links">
+                <h4>Plant Categories</h4>
+                <a href="#collections">Indoor Plants</a>
+                <a href="#collections">Outdoor Plants</a>
+                <a href="#collections">Flowering Plants</a>
+                <a href="#contact">Plant Enquiry</a>
+            </div>
+            <div class="footer-links">
+                <h4>Information</h4>
+                <a href="#contact">Contact</a>
+                <a href="#contact">Privacy Policy</a>
+                <a href="#contact">Terms & Conditions</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2026 Nursery Plants. Demo Website – All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
